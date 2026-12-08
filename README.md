@@ -6,7 +6,7 @@ Este projeto reúne algumas análises simples de vendas desenvolvidas durante um
 
 O objetivo foi explorar dados comerciais e transformá-los em informações visuais, facilitando a compreensão dos resultados e a identificação de padrões relacionados às vendas.
 
-## 🛠️ Ferramenta utilizada
+##  Ferramenta utilizada
 
 - **Microsoft Power BI** — criação de relatórios e visualizações de dados.
 
